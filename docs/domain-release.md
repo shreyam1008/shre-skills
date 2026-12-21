@@ -29,12 +29,16 @@ Changing DNS alone cannot restore a retired host.
 
 ## Public checks
 
+Use `$origin` for the 404 check. Crawlers can pick up a full test URL even
+inside a code example.
+
 ```bash
+origin=https://skills.shreyam1008.com.np
 curl -sSIL http://skills.shreyam1008.com.np/
-curl -fsSIL https://skills.shreyam1008.com.np/
-curl -fsSL https://skills.shreyam1008.com.np/robots.txt
-curl -fsSL https://skills.shreyam1008.com.np/sitemap.xml
-curl -sS -o /dev/null -w '%{http_code}' https://skills.shreyam1008.com.np/nonexistent-review-page
+curl -fsSIL "$origin/"
+curl -fsSL "$origin/robots.txt"
+curl -fsSL "$origin/sitemap.xml"
+curl -sS -o /dev/null -w '%{http_code}\n' "$origin/nonexistent-review-page"
 ```
 
 Pass criteria: HTTP redirects to HTTPS, valid TLS and a 200 home page, canonical

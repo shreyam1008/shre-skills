@@ -22,10 +22,10 @@ search, command copying, and the global bunx/npx choice; bunx is the default.
 SEO metadata includes a descriptive title and description, canonical URL,
 Open Graph and Twitter text previews, and WebSite/CollectionPage/ItemList
 structured data. The sitemap lists the canonical catalog and any focused HTML
-usage guides. Browser DevTools lives at `/browser-devtools/` and HTML-in-Canvas
-at `/html-in-canvas/`, outside
-the `/skills/*` Markdown header scope. Its catalog card, JSON-LD, and machine-readable
-record use each guide's URL; the complete skill folder remains under `/skills/`.
+usage guides. The Browser DevTools, HTML-in-Canvas and Project Storage guides live at
+`/browser-devtools/`, `/html-in-canvas/` and `/project-storage/`, outside the
+`/skills/*` Markdown header scope. Each catalog card, JSON-LD entry and machine-readable
+record uses its guide URL. The complete skill folder remains under `/skills/`.
 Guides have unique titles/descriptions, canonical and social metadata, and
 visible breadcrumbs matching their BreadcrumbList structured data. Guide URLs
 are generated into the sitemap and agent indexes from the catalog records.

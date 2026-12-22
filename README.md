@@ -10,7 +10,7 @@ Public catalog and release state are recorded in [`product.json`](product.json) 
 
 HTML/CSS/JS · React + TanStack · performance · caching · security · HTML-in-Canvas · GPU/WASM rendering
 
-[![skills](https://img.shields.io/badge/skills-23-6C5CE7?style=for-the-badge)](#-skills)
+[![skills](https://img.shields.io/badge/skills-24-6C5CE7?style=for-the-badge)](#-skills)
 [![license](https://img.shields.io/badge/license-MIT-00B894?style=for-the-badge)](LICENSE)
 [![sources](https://img.shields.io/badge/sources-pinned_primary-0984E3?style=for-the-badge)](docs/source-baselines.json)
 [![by](https://img.shields.io/badge/by-buggythegret-FD79A8?style=for-the-badge)](https://shreyam1008.com.np)
@@ -81,7 +81,7 @@ installing the skill alone does not install the controller or connect MCP.
 See the [short usage guide](https://skills.shreyam1008.com.np/browser-devtools/).
 
 <details open>
-<summary><b>📋 Copy all 23 one-liners</b></summary>
+<summary><b>📋 Copy all 24 one-liners</b></summary>
 
 ```bash
 bunx skills add shreyam1008/shre-skills --skill code-quality
@@ -92,6 +92,7 @@ bunx skills add shreyam1008/shre-skills --skill css
 bunx skills add shreyam1008/shre-skills --skill database-guardrails
 bunx skills add shreyam1008/shre-skills --skill javascript
 bunx skills add shreyam1008/shre-skills --skill git
+bunx skills add shreyam1008/shre-skills --skill project-storage
 bunx skills add shreyam1008/shre-skills --skill react-best-practices
 bunx skills add shreyam1008/shre-skills --skill tanstack
 bunx skills add shreyam1008/shre-skills --skill web-performance
@@ -124,6 +125,7 @@ bunx skills add shreyam1008/shre-skills --skill webview2-winui
 | [`css`](skills/css/SKILL.md) | Grid/flex, container queries, `:has()`/`@scope`, tokens. |
 | [`javascript`](skills/javascript/SKILL.md) | Modern JS/TS: async, immutability, footguns. |
 | [`git`](skills/git/SKILL.md) | Commits, branching, rebase/merge, recovery. |
+| [`project-storage`](skills/project-storage/SKILL.md) | Place build outputs and artifacts on secondary drives while preserving project paths. [Usage guide](https://skills.shreyam1008.com.np/project-storage/). |
 | [`react-best-practices`](skills/react-best-practices/SKILL.md) | React components, effects, data loading, and rendering-performance diagnosis. |
 | [`tanstack`](skills/tanstack/SKILL.md) | Query/Router/Table/Form/Start; cache keys, mutations, and route data. |
 | [`web-performance`](skills/web-performance/SKILL.md) | Core Web Vitals, adaptive frame budgets, scheduling, load speed. |
@@ -179,7 +181,7 @@ See the [Skills CLI documentation](https://github.com/vercel-labs/skills) for ag
 
 ### Merged skills
 
-The library now has 23 focused skills. Use these replacement names for new Skills CLI installs:
+The library now has 24 focused skills. Use these replacement names for new Skills CLI installs:
 
 | Previous name | Replacement |
 |---|---|

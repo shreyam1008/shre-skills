@@ -91,6 +91,24 @@
     "summary": "Find the right path through DOM, SVG, Canvas, GPU, and WASM for your workload.",
     "prompt": "Choose a rendering approach for: [Describe the workload, interaction, and target devices]. Compare DOM, SVG, Canvas, workers, WebGL, WebGPU, and WASM against the measured bottleneck. Recommend the least specialized suitable path, preserving semantics, accessibility, fallback, and recovery, with a validation plan. For detailed guidance, read https://skills.shreyam1008.com.np/skills/low-level-web-rendering/SKILL.md and only needed linked references; apply it without installing the skill."
   },
+  "project-storage": {
+    "title": "Project storage",
+    "category": "Foundations",
+    "summary": "Keep source code on fast storage and move heavy build output to a second drive without changing project paths.",
+    "prompt": "Review storage for [project path and available drives]. Identify which builds and caches write the most, estimate space savings, and recommend a layout that keeps existing paths working. Leave files and mounts unchanged. Read https://skills.shreyam1008.com.np/skills/project-storage/SKILL.md and apply its guidance without installing the skill.",
+    "guide": {
+      "title": "Project storage across SSDs and HDDs",
+      "intro": "Keep source code and dependencies on the fast drive. Find the builds, caches and test runs that write the most data, then decide which outputs belong on a second disk.",
+      "steps": [
+        "Choose a project and list the drives available for generated files. Start with a read-only review.",
+        "Compare the space each directory occupies with the amount it writes during a typical build. A small cache that gets rewritten often can matter more than an old archive.",
+        "Pick one directory to test. For example, try a Rust build with a separate target directory while leaving the repository in place.",
+        "After approving a change, compare a cold build and a repeated edit. Check the destination, the space recovered and what happens if the second disk is missing."
+      ],
+      "requirements": "The agent needs access to the project and local storage information. The default prompt requests a plan only.",
+      "note": "Keep unique files backed up. For tools that expect a fixed path, a Linux bind mount can keep that path working while storing its contents on another disk."
+    }
+  },
   "react-best-practices": {
     "title": "React correctness & performance",
     "category": "React",

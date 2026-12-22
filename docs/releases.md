@@ -7,6 +7,12 @@ The repository will use CalVer tags in `YYYY.MM.DD` form. A tag is created only 
 
 No CalVer release has been published yet. The current public GitHub repository remains the distribution authority until the first verified tag is created. The custom-domain catalog is live on Cloudflare Pages with verified HTTPS; a live catalog is distinct from a tagged release.
 
+## 2026-12-22 — Project storage
+
+The 24th skill, `project-storage`, helps developers compare SSD and HDD placement
+for builds, caches and generated files. The [usage guide](https://skills.shreyam1008.com.np/project-storage/)
+includes a read-only review prompt and checks for cold and incremental builds.
+
 ## 2026-10-26 — HTML-in-Canvas skill and website guide (main, untagged)
 
 Added `html-in-canvas` as a focused implementation skill with optional context

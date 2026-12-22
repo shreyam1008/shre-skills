@@ -2,6 +2,13 @@
 
 Last checked: 2 October 2026 (UTC)
 
+## Project storage — 22 December 2026
+
+The catalog adds [Project storage](https://skills.shreyam1008.com.np/project-storage/)
+with a public [Markdown entry point](https://skills.shreyam1008.com.np/skills/project-storage/SKILL.md).
+The site build includes the guide in the sitemap, structured data, skills.json
+and llms.txt. These discovery links do not confirm external search indexing.
+
 ## HTML-in-Canvas publication — 26 October 2026
 
 The main update adds a 23rd skill, `html-in-canvas`, and the dedicated
